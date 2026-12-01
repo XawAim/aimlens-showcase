@@ -1,67 +1,67 @@
 # AimLens
 
-**Локальная аналитика тренировок для aim-тренажёров.** Приложение собирает историю
-забегов, считает метрики и объясняет, что происходит с навыком: где рост, где плато,
-что именно просело и на что смотреть дальше.
+**Local training analytics for aim trainers.** The app collects your run history,
+computes the metrics and explains what is happening to your skill: where the growth is,
+where the plateau is, what exactly has dropped and what to look at next.
 
-> Это витрина проекта. Исходный код закрыт: здесь только описание продукта.
+> This is a project showcase. The source code is closed — this repository only describes
+> the product.
 
 ---
 
-## Зачем
+## Why
 
-Aim-тренажёры дают таблицу результатов: score, точность, время реакции. Но они не
-отвечают на главный вопрос — **становлюсь ли я лучше и за счёт чего**.
+Aim trainers give you a table of results: score, accuracy, reaction time. What they do
+not answer is the real question — **am I actually getting better, and why**.
 
-AimLens смотрит на историю целиком: находит персональные рекорды, считает медиану и
-стабильность, показывает тренд и отличает реальный рост от случайного всплеска.
-Отдельно — по навыкам: клики, Tracking, Target Switching.
+AimLens looks at the whole history: it finds personal bests, computes the median and
+stability, shows the trend and tells a real improvement apart from a lucky spike.
+Separately, per skill: clicking, tracking, target switching, reaction.
 
-## Что умеет
+## What it does
 
-- **Импорт из тренажёров.** Fitz's Aim Trainer — автопоиск базы и ручной импорт
-  `.json`. KovaaK's — в работе.
-- **Обновление в реальном времени.** Приложение следит за данными раз в 5 секунд:
-  новые забеги появляются в интерфейсе без перезагрузки.
-- **Метрики, а не просто цифры.** Personal Best, медиана, стабильность, тренд,
-  объём тренировок, разбивка по навыкам.
-- **Выводы словами.** Вместо графика «просто так» — формулировка: рост идёт, плато,
-  падение точности при росте скорости, нехватка данных для вывода.
-- **Экран сценария.** История конкретного сценария: KPI, график score, разбор
-  навыков, личные рекорды.
-- **Shot map.** Карта попаданий с сравнением «до/после» по периодам.
-- **Заметки.** Можно привязать заметку к забегу прямо в таблице.
-- **Отчёты за период** и **резервная копия базы** с восстановлением.
-- **Светлая и тёмная темы**, иконки, оформление дашборда под себя.
+- **Import from trainers.** Fitz's Aim Trainer — automatic database discovery and manual
+  `.json` import. KovaaK's — in progress.
+- **Live updates.** The app watches the data every 5 seconds: new runs show up in the UI
+  without a reload.
+- **Metrics, not just numbers.** Personal Best, median, stability, trend, training volume,
+  per-skill breakdown.
+- **Insights in plain words.** Instead of a chart "just because" — a statement: growth is
+  happening, plateau, accuracy dropping as speed rises, not enough data for a conclusion.
+- **Scenario page.** History of a single scenario: KPIs, score chart, skill breakdown,
+  personal records.
+- **Shot map.** Hit map with a before/after comparison across periods.
+- **Notes.** Attach a note to a run straight from the table.
+- **Period reports** and **database backup** with restore.
+- **Light and dark themes**, icons, custom dashboard layout.
 
-## Принципы
+## Principles
 
-- **Данные не покидают компьютер.** Ни облака, ни аккаунтов, ни телеметрии.
-- **Без ИИ в MVP.** Все выводы — детерминированные правила на ваших же данных:
-  одинаковый ввод даёт одинаковый вывод, без «галлюцинаций».
-- **Локальная база.** SQLite рядом с приложением, с миграциями схемы и бэкапами.
+- **Data never leaves your computer.** No cloud, no accounts, no telemetry.
+- **No AI in the MVP.** Every insight is a deterministic rule over your own data: the
+  same input gives the same output, no hallucinations.
+- **Local database.** SQLite next to the app, with schema migrations and backups.
 
-## Стек
+## Stack
 
-| Слой | Что используется |
+| Layer | What is used |
 |---|---|
-| Оболочка | Tauri 2 |
-| Ядро | Rust |
-| Интерфейс | React + TypeScript |
-| Хранилище | SQLite |
+| Shell | Tauri 2 |
+| Core | Rust |
+| UI | React + TypeScript |
+| Storage | SQLite |
 
-Платформы: macOS и Windows.
+Platforms: macOS and Windows.
 
-## Статус
+## Status
 
-MVP в активной разработке. Готовы: импорт Fitz's, дашборд, экран сценария, лента
-рекордов, отчёты за период, заметки, shot map, настройки, мастер первого запуска,
-резервное копирование.
+MVP in active development. Done: Fitz's import, dashboard, scenario page, records feed,
+period reports, notes, shot map, settings, first-run wizard, backup and restore.
 
-Дальше: адаптивный план тренировок, рекомендации и — отдельно — KovaaK's / Aimlabs /
-Aimbeast как источники данных.
+Next: adaptive training plan, recommendations and — separately — KovaaK's / Aimlabs /
+Aimbeast as data sources.
 
-## Связь
+## Contact
 
-Проект ведёт [@XawAim](https://github.com/XawAim). Исходный код приватный; по вопросам
-о проекте, демо или сотрудничестве — пишите в GitHub.
+Maintained by [@XawAim](https://github.com/XawAim). The source code is private; for
+questions about the project, a demo or collaboration — open a GitHub issue.
