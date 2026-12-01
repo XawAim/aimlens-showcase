@@ -1,8 +1,8 @@
 # AimLens
 
-**Local training analytics for aim trainers.** The app collects your run history,
-computes the metrics and explains what is happening to your skill: where the growth is,
-where the plateau is, what exactly has dropped and what to look at next.
+**Training analytics for aim trainers.** The app collects your run history, computes the
+metrics and explains what is happening to your skill: where the growth is, where the
+plateau is, what exactly has dropped and what to look at next.
 
 > This is a project showcase. The source code is closed — this repository only describes
 > the product.
@@ -20,13 +20,13 @@ Separately, per skill: clicking, tracking, target switching, reaction.
 
 ## What it does
 
-- **Import from trainers.** Fitz's Aim Trainer — automatic database discovery and manual
-  `.json` import. KovaaK's — in progress.
+- **Import from trainers.** Fitz's Aim Trainer today: automatic database discovery and
+  manual `.json` import. Aimlabs, KovaaK's and other trainers are planned.
 - **Live updates.** The app watches the data every 5 seconds: new runs show up in the UI
   without a reload.
-- **Metrics, not just numbers.** Personal Best, median, stability, trend, training volume,
-  per-skill breakdown.
-- **Insights in plain words.** Instead of a chart "just because" — a statement: growth is
+- **Metrics.** Personal Best, median, stability, trend, training volume, per-skill
+  breakdown.
+- **Insights in plain words.** Not a chart on its own, but a statement: growth is
   happening, plateau, accuracy dropping as speed rises, not enough data for a conclusion.
 - **Scenario page.** History of a single scenario: KPIs, score chart, skill breakdown,
   personal records.
@@ -34,13 +34,6 @@ Separately, per skill: clicking, tracking, target switching, reaction.
 - **Notes.** Attach a note to a run straight from the table.
 - **Period reports** and **database backup** with restore.
 - **Light and dark themes**, icons, custom dashboard layout.
-
-## Principles
-
-- **Data never leaves your computer.** No cloud, no accounts, no telemetry.
-- **No AI in the MVP.** Every insight is a deterministic rule over your own data: the
-  same input gives the same output, no hallucinations.
-- **Local database.** SQLite next to the app, with schema migrations and backups.
 
 ## Stack
 
@@ -58,8 +51,8 @@ Platforms: macOS and Windows.
 MVP in active development. Done: Fitz's import, dashboard, scenario page, records feed,
 period reports, notes, shot map, settings, first-run wizard, backup and restore.
 
-Next: adaptive training plan, recommendations and — separately — KovaaK's / Aimlabs /
-Aimbeast as data sources.
+Next: more data sources (Aimlabs, KovaaK's and others), adaptive training plan,
+recommendations.
 
 ## Contact
 
